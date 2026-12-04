@@ -118,6 +118,17 @@ lanes unless they block a specific publication operation. For volatile
 recommendations, record the decision question, evidence basis (with checked
 date/revision as applicable), and recheck trigger.
 
+When an external input influences a required PR gate, trace the check's owner,
+event, evaluated revision, causal scope, failure meanings, and recovery. Ask
+whether unrelated inventory decay or a service outage can block an untouched
+contribution. Compare changed-input checks plus monitored full scans against
+advisory or manual review; name what each option leaves unchecked and who owns
+missed or failed monitoring. Keep a required gate until its owner authorizes a
+change, and do not call an unavailable verifier a clean result. Test an
+unrelated broken resource, a broken changed resource, an unavailable verifier,
+and a no-change PR. Apply this to skill-repository controls, not as a blanket
+rule for other repository types.
+
 ## 7. Inspect behavioral evidence
 
 Decision-heavy skills should have compact fixtures covering:
