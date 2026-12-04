@@ -1,5 +1,18 @@
 # Automation Bots and Workflow Boundaries
 
+## 2026-12-04: External inputs in pull-request gates
+
+**Question:** Can a required check for a skill repository block an unrelated
+contribution because an external resource or verifier is unavailable? Compare
+the check's causal scope and recovery with scheduled monitoring and an explicit
+manual-review path. This is a local architectural judgment, not a GitHub rule.
+[GitHub's required-check guidance](https://docs.github.com/en/pull-requests/how-tos/merge-and-close-pull-requests/troubleshooting-required-status-checks)
+describes skipped workflows and jobs; its [event reference](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule)
+describes schedule delays. Checked 2026-12-04; recheck when event or protection
+semantics change. A [curated-list change](https://github.com/CodeSigils/awesome-agent-trust/pull/80)
+is implementation evidence of changed-input checks plus full scans, not proof
+that the same policy fits every skill repository.
+
 > Reviewed: 2026-11-17
 >
 > Evidence type: repository configuration, GitHub runner-image announcements,
