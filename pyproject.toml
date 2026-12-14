@@ -9,7 +9,7 @@ dependencies = []
 dev = [
   "pyyaml==6.0.4",
   "ruff==0.17.7",
-  "ty==1.1.0",
+  "ty==1.4.0",
 ]
 
 [tool.uv]
